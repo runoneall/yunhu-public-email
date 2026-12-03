@@ -1,0 +1,23 @@
+{
+  "name": "yunhu-public-email",
+  "type": "module",
+  "scripts": {
+    "dev": "$npx_execpath wrangler dev",
+    "build": "$npx_execpath wrangler build",
+    "preview": "$npx_execpath wrangler preview",
+    "deploy": "$npx_execpath wrangler deploy",
+    "check": "$npx_execpath tsc",
+    "format": "$npx_execpath prettier --write ."
+  },
+  "dependencies": {
+    "postal-mime": "^4.2.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.170.0"
+  }
+}
