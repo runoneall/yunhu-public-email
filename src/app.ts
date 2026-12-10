@@ -25,8 +25,8 @@ export default {
           content: {
             text: `<div style="background-color: white; color: black;">
   <ul>
-    <li>From: ${message_from}</li>
-    <li>To: ${message_to}</li>
+    <li>发: ${message_from}</li>
+    <li>收: ${message_to}</li>
   </ul>
   <hr>
   <details>
